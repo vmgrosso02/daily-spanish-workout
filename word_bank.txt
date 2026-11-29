@@ -253,3 +253,7 @@
     Ejemplo: "El chef nos contó un chiste muy divertido durante la cena." (The chef told us a very funny joke during dinner.)
     Fecha: 2026-11-28
 
+64. el reto — the challenge
+    Ejemplo: "Acepté el reto de aprender un nuevo idioma." (I accepted the challenge of learning a new language.)
+    Fecha: 2026-11-29
+
