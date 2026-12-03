@@ -265,3 +265,7 @@
     Ejemplo: "Necesito hacer un trámite en el banco." (I need to do a procedure at the bank.)
     Fecha: 2026-12-01
 
+67. la costumbre — habit / custom
+    Ejemplo: "Tengo la costumbre de leer un libro cada noche" (I have the habit of reading a book every night)
+    Fecha: 2026-12-02
+
