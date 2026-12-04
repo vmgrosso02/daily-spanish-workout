@@ -269,3 +269,7 @@
     Ejemplo: "Tengo la costumbre de leer un libro cada noche" (I have the habit of reading a book every night)
     Fecha: 2026-12-02
 
+68. la maleta — suitcase
+    Ejemplo: "Compré una maleta nueva para el viaje." (I bought a new suitcase for the trip.)
+    Fecha: 2026-12-04
+
