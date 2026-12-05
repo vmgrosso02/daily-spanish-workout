@@ -273,3 +273,7 @@
     Ejemplo: "Compré una maleta nueva para el viaje." (I bought a new suitcase for the trip.)
     Fecha: 2026-12-04
 
+69. el paraguas — the umbrella
+    Ejemplo: "Compré un paraguas azul ayer porque llueve mucho" (I bought a blue umbrella yesterday because it rains a lot)
+    Fecha: 2026-12-05
+
