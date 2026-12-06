@@ -277,3 +277,7 @@
     Ejemplo: "Compré un paraguas azul ayer porque llueve mucho" (I bought a blue umbrella yesterday because it rains a lot)
     Fecha: 2026-12-05
 
+70. el pariente — relative
+    Ejemplo: "Mis parientes llegan mañana por la mañana" (My relatives arrive tomorrow morning)
+    Fecha: 2026-12-06
+
