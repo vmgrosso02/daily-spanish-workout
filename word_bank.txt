@@ -293,3 +293,7 @@
     Ejemplo: "Veo una gran muchedumbre en la plaza." (I see a large crowd in the square.)
     Fecha: 2026-12-09
 
+74. la cartera — wallet / briefcase
+    Ejemplo: "Compré una cartera nueva en la tienda" ("I bought a new wallet in the store")
+    Fecha: 2026-12-10
+
