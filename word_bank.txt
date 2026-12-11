@@ -297,3 +297,7 @@
     Ejemplo: "Compré una cartera nueva en la tienda" ("I bought a new wallet in the store")
     Fecha: 2026-12-10
 
+75. la paciencia — patience
+    Ejemplo: "Necesito mucha paciencia para hablar español." (I need a lot of patience to speak Spanish.)
+    Fecha: 2026-12-11
+

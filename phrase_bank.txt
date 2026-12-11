@@ -297,3 +297,7 @@
     Ejemplo: "Tengo ganas de comer una hamburguesa con papas fritas" ("I feel like eating a hamburger with french fries")
     Fecha: 2026-12-10
 
+75. poco a poco — little by little
+    Ejemplo: "Aprendo español poco a poco." (I am learning Spanish little by little.)
+    Fecha: 2026-12-11
+
