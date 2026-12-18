@@ -325,3 +325,7 @@
     Ejemplo: "El gato duerme en el tejado de la casa." (The cat sleeps on the roof of the house.)
     Fecha: 2026-12-17
 
+82. el paraguas — umbrella
+    Ejemplo: "Compré un paraguas azul para la lluvia" (I bought a blue umbrella for the rain)
+    Fecha: 2026-12-18
+
