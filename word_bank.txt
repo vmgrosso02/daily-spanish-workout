@@ -337,3 +337,7 @@
     Ejemplo: "Comer pan con queso por la mañana es una costumbre muy antigua" (Eating bread with cheese in the morning is a very old custom)
     Fecha: 2026-12-20
 
+85. la muchedumbre — crowd
+    Ejemplo: "Veo una gran muchedumbre en la calle" (I see a large crowd on the street)
+    Fecha: 2026-12-21
+
