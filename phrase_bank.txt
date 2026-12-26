@@ -357,3 +357,7 @@
     Ejemplo: "No quiero perder los estribos en la tienda" (I do not want to lose my temper in the store)
     Fecha: 2026-12-25
 
+90. poco a poco — little by little
+    Ejemplo: "Aprendo español poco a poco con mi profesor." (I am learning Spanish little by little with my teacher.)
+    Fecha: 2026-12-26
+
