@@ -365,3 +365,7 @@
     Ejemplo: "Veo una gran muchedumbre en la calle." (I see a large crowd on the street.)
     Fecha: 2026-12-27
 
+92. el pariente — relative
+    Ejemplo: "Siempre visito a mi pariente en el hospital" ("I always visit my relative in the hospital")
+    Fecha: 2026-12-28
+
