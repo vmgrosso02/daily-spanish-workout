@@ -369,3 +369,7 @@
     Ejemplo: "Siempre visito a mi pariente en el hospital" ("I always visit my relative in the hospital")
     Fecha: 2026-12-28
 
+93. la costumbre — habit / custom
+    Ejemplo: "Comer pan con queso es una costumbre vieja" (Eating bread with cheese is an old custom)
+    Fecha: 2026-12-29
+
