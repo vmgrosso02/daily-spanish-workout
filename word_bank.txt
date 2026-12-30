@@ -373,3 +373,7 @@
     Ejemplo: "Comer pan con queso es una costumbre vieja" (Eating bread with cheese is an old custom)
     Fecha: 2026-12-29
 
+94. la costumbre — habit / custom
+    Ejemplo: "Tengo la costumbre de tomar café por la mañana" (I have the habit of drinking coffee in the morning)
+    Fecha: 2026-12-30
+
