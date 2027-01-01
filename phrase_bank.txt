@@ -381,3 +381,7 @@
     Ejemplo: "Tengo prisa porque el autobús sale pronto." (I am in a hurry because the bus leaves soon.)
     Fecha: 2026-12-31
 
+96. poco a poco — little by little
+    Ejemplo: "Aprendo español poco a poco" (I learn Spanish little by little)
+    Fecha: 2027-01-01
+

@@ -381,3 +381,7 @@
     Ejemplo: "Hay mucho desorden en la sala." (There is a lot of mess in the living room.)
     Fecha: 2026-12-31
 
+96. la paciencia — patience
+    Ejemplo: "Tengo mucha paciencia con los estudiantes" (I have a lot of patience with the students)
+    Fecha: 2027-01-01
+
